@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- If Google Search Console asks you to verify this site, paste its "HTML tag" on the next line. -->
+
+<title>Pulse Sync</title>
+<style>
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f6f8;color:#14191e}
+  main{max-width:680px;margin:0 auto;padding:48px 20px}
+  h1{font-size:32px;margin:0 0 4px}
+  .sub{color:#5a6670;margin:0 0 28px}
+  .card{background:#fff;border:1px solid #dde3e8;border-radius:14px;padding:20px 22px;margin-bottom:16px}
+  h2{font-size:18px;margin:0 0 8px}
+  ul{margin:0;padding-left:20px}
+  a{color:#1f6fd0}
+  footer{color:#5a6670;font-size:14px;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Pulse Sync</h1>
+  <p class="sub">A personal tool that copies my own Fitbit data into my personal fitness dashboard.</p>
+
+  <div class="card">
+    <h2>What it does</h2>
+    <p>Pulse Sync is a Google Apps Script that runs in its owner's Google account. Every two hours it reads the owner's own
+      health and fitness data from the Google Health API (sleep, heart rate, heart-rate variability, breathing rate, blood oxygen,
+      skin temperature, steps, calories, active zone minutes, workouts, weight and VO₂ max). It saves a daily summary of the
+      last 7 days to a single file in the owner's Google Drive, which their personal dashboard reads.</p>
+  </div>
+
+  <div class="card">
+    <h2>Who it is for</h2>
+    <p>Pulse Sync is used by one person, its owner, for their own data. It is not offered to the public and does not access
+      anyone else's account.</p>
+  </div>
+
+  <div class="card">
+    <h2>Access it uses</h2>
+    <ul>
+      <li>Read-only access to Google Health activity and fitness, sleep, and health metrics data.</li>
+      <li>Access to the one Google Drive file it creates (nothing else in Drive).</li>
+      <li>Permission to run on a schedule and to connect to Google's APIs.</li>
+    </ul>
+  </div>
+
+  <p><a href="privacy.html">Privacy policy</a></p>
+  <footer>Pulse Sync · personal project</footer>
+</main>
+</body>
+</html>

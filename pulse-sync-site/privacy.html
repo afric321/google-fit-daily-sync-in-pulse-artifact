@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse Sync · Privacy Policy</title>
+<style>
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f4f6f8;color:#14191e}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+  h1{font-size:30px;margin:0 0 4px}
+  .sub{color:#5a6670;margin:0 0 28px}
+  h2{font-size:19px;margin:32px 0 8px}
+  table{border-collapse:collapse;width:100%;font-size:15px;background:#fff}
+  th,td{border:1px solid #dde3e8;padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#eef2f5}
+  ul{padding-left:20px}
+  a{color:#1f6fd0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Pulse Sync Privacy Policy</h1>
+  <p class="sub">Effective date: 8 December 2026 · Last updated: 8 December 2026</p>
+
+  <p>This Privacy Policy describes how <b>Pulse Sync</b> ("the app", "we") collects, uses, stores, shares and deletes
+    information when you authorize it with your Google Account. Pulse Sync is a personal Google Apps Script that copies the
+    signed-in user's own health and fitness data from the Google Health API into a single summary file in that same user's
+    Google Drive, so the user can view their trends in their personal fitness dashboard. Pulse Sync is used only by its
+    owner and is not offered to the public.</p>
+
+  <h2>1. Information we collect</h2>
+  <p>Pulse Sync accesses only the Google user data listed below, only from the Google Account that authorized it, and only
+    with read-only access to health data. It does not collect your name, contacts, location, payment details, or any data
+    from other people.</p>
+  <table>
+    <tr><th>Google permission (scope)</th><th>Data accessed</th><th>Why it is needed</th></tr>
+    <tr><td>Google Health: activity and fitness (read-only)</td>
+      <td>Steps, total calories burned, active zone minutes, workouts/exercise sessions (type, start time, duration,
+        distance, steps, calories, average heart rate)</td>
+      <td>To show daily activity, training minutes and workout history in the user's dashboard.</td></tr>
+    <tr><td>Google Health: sleep (read-only)</td>
+      <td>Sleep sessions: start and end time, minutes asleep and awake, sleep stages (light, deep, REM)</td>
+      <td>To show sleep duration, consistency and sleep-stage trends.</td></tr>
+    <tr><td>Google Health: health metrics and measurements (read-only)</td>
+      <td>Heart rate samples, resting heart rate, heart rate variability, breathing rate, blood oxygen (SpO₂), nightly
+        skin temperature, VO₂ max, weight, body fat</td>
+      <td>To calculate recovery, strain, heart-rate zones and health-age estimates shown to the user.</td></tr>
+    <tr><td>Google Drive: files created by this app only (drive.file)</td>
+      <td>Only the one file Pulse Sync creates ("Pulse Weekly health sync.json"). No other Drive files are read or changed.</td>
+      <td>To save the daily summary where the user's dashboard can read it.</td></tr>
+    <tr><td>Apps Script: connect to external services; run on a schedule</td>
+      <td>No personal data. Lets the script call Google's APIs and run every two hours.</td>
+      <td>To keep the summary up to date automatically.</td></tr>
+  </table>
+
+  <h2>2. How we use the information</h2>
+  <ul>
+    <li>To calculate daily summaries (for example hours slept, resting heart rate, steps, minutes in each heart-rate zone)
+      for the most recent 7 days.</li>
+    <li>To write those summaries to one file in the user's own Google Drive, which the user's personal dashboard reads to
+      display their own health and fitness trends.</li>
+  </ul>
+  <p>Pulse Sync does <b>not</b> use Google user data for advertising, marketing, credit decisions, profiling, selling, or
+    training artificial-intelligence or machine-learning models, and does not use it for any purpose other than showing the
+    user their own data.</p>
+
+  <h2>3. How we share or disclose information</h2>
+  <p>Pulse Sync does not sell, rent, share, transfer or disclose Google user data to any third party. Data moves only
+    between Google services inside the user's own Google Account (from the Google Health API to the user's Google Drive).
+    The user may choose to open that Drive file in their own personal dashboard; that is the user's own action with their own
+    file. Pulse Sync has no servers, databases, analytics, cookies or tracking of its own. We would disclose information only
+    if required by law.</p>
+
+  <h2>4. How we store and protect information</h2>
+  <ul>
+    <li>Pulse Sync runs on Google Apps Script inside the user's Google Account and keeps no copy of the data anywhere else.</li>
+    <li>The only stored output is the summary file in the user's Google Drive, which is private to the user unless they
+      choose to share it, and is protected by Google's security, including encryption in transit and at rest.</li>
+    <li>All connections to Google's APIs use HTTPS. Access tokens are managed by Google and are never stored by the app.</li>
+  </ul>
+
+  <h2>5. Data retention and deletion</h2>
+  <ul>
+    <li>The summary file holds only the most recent 7 days and is overwritten every two hours, so older data is not kept by
+      Pulse Sync.</li>
+    <li>Pulse Sync does not change or delete any data in Google Health.</li>
+    <li>You can stop Pulse Sync and delete its data at any time: delete the file "Pulse Weekly health sync.json" from Google
+      Drive, delete the Apps Script project, and remove Pulse Sync's access at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Once access is removed,
+      Pulse Sync can no longer read any data.</li>
+    <li>You can also ask us to delete data by contacting us (section 9); we will respond within 30 days.</li>
+  </ul>
+
+  <h2>6. Google API Services User Data Policy (Limited Use)</h2>
+  <p>Pulse Sync's use and transfer to any other app of information received from Google APIs will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.</p>
+
+  <h2>7. Children</h2>
+  <p>Pulse Sync is not directed to children under 13 (or the minimum age in your country) and does not knowingly collect
+    their data.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new "Last updated" date.</p>
+
+  <h2>9. Contact</h2>
+  <p>For questions about this Privacy Policy or to request deletion of your data, email
+    <a href="mailto:YOUR-SUPPORT-EMAIL">YOUR-SUPPORT-EMAIL</a>.</p>
+
+  <p><a href="index.html">← Pulse Sync home</a></p>
+</main>
+</body>
+</html>
