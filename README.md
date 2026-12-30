@@ -1,0 +1,1 @@
+# google-fit-daily-sync-in-pulse-artifact
